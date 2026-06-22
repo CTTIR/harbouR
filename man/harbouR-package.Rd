@@ -25,11 +25,11 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Raban Heller \email{raban.heller@charite.de}
+\strong{Maintainer}: R. Heller \email{raban.heller@charite.de}
 
 Authors:
 \itemize{
-  \item Raban Heller \email{raban.heller@charite.de}
+  \item R. Heller \email{raban.heller@charite.de}
 }
 
 }
