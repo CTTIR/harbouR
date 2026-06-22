@@ -22,10 +22,10 @@ Useful links:
 
 ## Author
 
-**Maintainer**: Raban Heller <raban.heller@charite.de>
+**Maintainer**: R. Heller <raban.heller@charite.de>
 ()
 
 Authors:
 
-- Raban Heller <raban.heller@charite.de>
+- R. Heller <raban.heller@charite.de>
  
