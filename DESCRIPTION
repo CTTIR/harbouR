@@ -35,7 +35,8 @@ Imports:
     rlang,
     stats,
     tibble,
-    tools
+    tools,
+    zip
 Suggests:
     bslib,
     dplyr,
@@ -43,12 +44,14 @@ Suggests:
     ggplot2,
     knitr,
     reactable,
+    readxl,
     rmarkdown,
     shiny,
     spelling,
     testthat (>= 3.0.0),
     tidyr,
-    withr
+    withr,
+    writexl
 Config/testthat/edition: 3
 VignetteBuilder: knitr
 Config/roxygen2/version: 8.0.0
