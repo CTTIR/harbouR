@@ -5,6 +5,9 @@ template:
 
 development:
   mode: auto
+
+authors:
+  Raban Heller:
 navbar:
   bg: dark
 
