@@ -45,6 +45,7 @@ Imports:
     tools,
     zip
 Suggests:
+    bit64,
     bslib (>= 0.6.0),
     htmltools,
     knitr,
