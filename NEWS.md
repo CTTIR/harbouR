@@ -12,6 +12,50 @@ Initial CRAN submission.
   before its `\dontrun{}` block.
 * `CITATION.cff`, `.zenodo.json` and the README citation carry the new
   version.
+* `CITATION.cff` and `.zenodo.json` name the maintainer as R. Heller and
+  give the title that `citation("harbouR")` prints.
+* The mapping table of the column-types vignette names the element type
+  of a list-column. Written into the table as plain text,
+  `list<character>` and `list<list>` were read as HTML tags, so the
+  table said `list` for multiple-select, collaborator, image and file
+  columns. The type names are now set as code.
+* On the website's dark theme, the values and the missing values in
+  printed example output are legible: they were dark blue and dark red
+  on a dark background.
+* The reference index of the website describes each group of functions,
+  and the authors page links the maintainer's name to his ORCID record
+  again.
+* The BibTeX entry shown in the README names the maintainer as
+  `citation("harbouR")` now prints him.
+* Tests now pin every problem `hb_validate_dtable()` documents, the
+  empty results of `hb_list_columns()`, `hb_list_views()` and
+  `summary()` for a table without columns or views, and the calls
+  `hb_append_rows()`, `hb_update_rows()` and `hb_update_column()` refuse
+  before anything is sent: a `chunk_size` that is not a positive number,
+  and a column update that asks for nothing or for two things at once.
+* The help pages of `hb_dtable()` and `hb_read_csv()` say that tables
+  need names of their own: two CSV files called `data.csv` in different
+  folders become two tables called `data`, a base that
+  `hb_validate_dtable()` reports and `hb_write_dtable()` refuses. Naming
+  `files` avoids it. A test pins both cases.
+* In a window between about 576 and 900 pixels wide, the explorer's
+  panels ran past the right edge: the layout kept them at least 576
+  pixels wide beside a sidebar that cannot be closed. They now narrow
+  with the window, and a wide table scrolls inside its card.
+* `hb_read_table()` on a server, given a fractional `n_max` such as
+  `1000.5`, sent one more request once the whole rows were read, asking
+  for `limit = 0`. It now stops there. The rows it returns are
+  unchanged.
+* `hb_write_xlsx()` into a folder that did not exist failed with an
+  error from the workbook writer that blamed permissions. It now
+  creates the folder, as `hb_write_dtable()` and `hb_write_csv()`
+  already did; a workbook refused for clashing sheet names still
+  creates nothing. The help pages of both say so.
+* `hb_write_csv()` gives the file of a table named like a Windows
+  device, such as `CON`, `NUL` or `LPT1`, a leading `_` (`_NUL.csv`).
+  Windows writes a file of such a name to the device, so the export of
+  that table was lost there. The explorer names its downloads the same
+  way.
 
 # harbouR 0.1.0
 
