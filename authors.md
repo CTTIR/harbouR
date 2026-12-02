@@ -2,9 +2,7 @@
 
 ## Authors
 
-- ****. Author,
-  maintainer, copyright holder.
-  
+- **R. Heller**. Author, maintainer, copyright holder.
 
 - **Paul Elsinghorst**. Author.
 
