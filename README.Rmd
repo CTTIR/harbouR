@@ -145,9 +145,8 @@ citation("harbouR")
 
 ## Authors
 
-harbouR is by Raban Heller, Paul Elsinghorst, Wiebke Derz, Matthias Ring,
-Gerhard Achatz and Vinzent Forstmeier. It grew out of their needs, field
-testing and data.
+harbouR is by Raban Heller and Simon Giebel. It grew out of their needs,
+field testing and data.
 
 ## What harbouR is for
 
