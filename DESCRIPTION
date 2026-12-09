@@ -4,7 +4,16 @@ Version: 1.0.0
 Date: 2026-11-10
 Authors@R: c(
     person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
-    person("Simon", "Giebel", role = "aut")
+    person("Wiebke", "Derz", role = "aut"),
+    person("Matthias", "Ring", role = "aut"),
+    person("Gerhard", "Achatz", role = "aut"),
+    person("Vinzent", "Forstmeier", role = "aut"),
+    person("Kai", "Kehe", role = "aut"),
+    person("Nicole", "Augat", role = "aut"),
+    person("Elisabeth", "Manger", role = "aut"),
+    person("Maximilian", "Kelsch", role = "aut"),
+    person("Simon", "Giebel", role = "aut"),
+    person("Paul", "Elsinghorst", role = "aut")
   )
 Description: An unofficial R client for self-hosted 'SeaTable' servers
     and for reading and writing 'SeaTable' data files directly. Reads a

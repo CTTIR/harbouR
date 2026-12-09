@@ -8,8 +8,26 @@ date-released: '2026-11-10'
 authors:
 - family-names: Heller
   given-names: R.
+- family-names: Derz
+  given-names: Wiebke
+- family-names: Ring
+  given-names: Matthias
+- family-names: Achatz
+  given-names: Gerhard
+- family-names: Forstmeier
+  given-names: Vinzent
+- family-names: Kehe
+  given-names: Kai
+- family-names: Augat
+  given-names: Nicole
+- family-names: Manger
+  given-names: Elisabeth
+- family-names: Kelsch
+  given-names: Maximilian
 - family-names: Giebel
   given-names: Simon
+- family-names: Elsinghorst
+  given-names: Paul
 repository-code: https://github.com/CTTIR/harbouR
 license: MIT
 identifiers:
