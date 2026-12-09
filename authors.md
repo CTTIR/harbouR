@@ -4,28 +4,19 @@
 
 - **R. Heller**. Author, maintainer, copyright holder.
 
-- **Paul Elsinghorst**. Author.
-
-- **Wiebke Derz**. Author.
-
-- **Matthias Ring**. Author.
-
-- **Gerhard Achatz**. Author.
-
-- **Vinzent Forstmeier**. Author.
+- **Simon Giebel**. Author.
 
 ## Citation
 
 Source:
 [`inst/CITATION`](https://github.com/CTTIR/harbouR/blob/main/inst/CITATION)
 
-Heller R, Elsinghorst P, Derz W, Ring M, Achatz G, Forstmeier V (2026).
-*harbouR: R Client for SeaTable Collaborative Databases*. R package
-version 1.0.0, <https://github.com/CTTIR/harbouR>.
+Heller R, Giebel S (2026). *harbouR: R Client for SeaTable Collaborative
+Databases*. R package version 1.0.0, <https://github.com/CTTIR/harbouR>.
 
     @Manual{,
       title = {{harbouR}: R Client for {SeaTable} Collaborative Databases},
-      author = {R. Heller and Paul Elsinghorst and Wiebke Derz and Matthias Ring and Gerhard Achatz and Vinzent Forstmeier},
+      author = {R. Heller and Simon Giebel},
       year = {2026},
       note = {R package version 1.0.0},
       url = {https://github.com/CTTIR/harbouR},
