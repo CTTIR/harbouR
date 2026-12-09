@@ -99,16 +99,21 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
+\strong{Maintainer}: R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
 
 Authors:
 \itemize{
-  \item R. Heller \email{raban.heller@uni-ulm.de} [copyright holder]
-  \item Paul Elsinghorst
+  \item R. Heller \email{raban.heller@uni-ulm.de} (affiliation: Ulm University) [copyright holder]
   \item Wiebke Derz
   \item Matthias Ring
   \item Gerhard Achatz
   \item Vinzent Forstmeier
+  \item Kai Kehe
+  \item Nicole Augat
+  \item Elisabeth Manger
+  \item Maximilian Kelsch
+  \item Simon Giebel
+  \item Paul Elsinghorst
 }
 
 }
