@@ -3,7 +3,8 @@ Title: Work with Self-Hosted 'SeaTable' Servers and Data Files
 Version: 1.0.0
 Date: 2026-11-10
 Authors@R: c(
-    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph")),
+    person("R.", "Heller", , "raban.heller@uni-ulm.de", role = c("aut", "cre", "cph"),
+      comment = c(affiliation = "Ulm University; Technische Universität Berlin; Charité – Universitätsmedizin Berlin")),
     person("Simon", "Giebel", role = "aut")
   )
 Description: An unofficial R client for self-hosted 'SeaTable' servers
