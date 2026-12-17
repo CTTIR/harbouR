@@ -23,18 +23,20 @@ cited_names <- function(cite) {
 
 test_that("the citation names every author when only Authors@R is given", {
   meta <- source_meta()
+  meta[["Authors@R"]] <- paste0(
+    'c(person("Ann", "Author", role = c("aut", "cre")), ',
+    'person("Bob", "Builder", role = "aut"), ',
+    'person("Cy", "Contributor", role = "ctb"))'
+  )
   expect_false("Author" %in% names(meta))
   cite <- utils::readCitationFile(citation_file(), meta = meta)
   expect_identical(
     cited_names(cite),
-    c(
-      "R. Heller", "Paul Elsinghorst", "Wiebke Derz", "Matthias Ring",
-      "Gerhard Achatz", "Vinzent Forstmeier"
-    )
+    c("Ann Author", "Bob Builder")
   )
   bib <- paste(utils::toBibtex(cite), collapse = " ")
-  expect_match(bib, "R. Heller and Paul Elsinghorst", fixed = TRUE)
-  expect_match(bib, "and Vinzent Forstmeier", fixed = TRUE)
+  expect_match(bib, "Ann Author and Bob Builder", fixed = TRUE)
+  expect_false(grepl("Cy Contributor", bib, fixed = TRUE))
 })
 
 test_that("a rendered Author field still takes precedence", {
