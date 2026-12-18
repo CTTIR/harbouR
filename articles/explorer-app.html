@@ -110,21 +110,21 @@
 </div>
 <!-- cttir-vignette-logo: end -->
 <p><code><a href="../reference/hb_run_explorer.html">hb_run_explorer()</a></code> launches a Shiny app for working with
-a SeaTable base without writing any R. Reach for it when you want to
-<em>see</em> what is in a base; reach for the programmatic API
-(<code><a href="../reference/hb_read_table.html">hb_read_table()</a></code>, <code><a href="../reference/hb_query.html">hb_query()</a></code> and friends) when
-you want to <em>do</em> something with the data.</p>
+a SeaTable base without writing any R. Use the application to
+<em>inspect</em> the contents of a base and the programmatic API
+(<code><a href="../reference/hb_read_table.html">hb_read_table()</a></code>, <code><a href="../reference/hb_query.html">hb_query()</a></code> and related
+functions) to <em>process</em> the data.</p>
 <p>The app and its UI dependencies (<code>shiny</code>,
 <code>bslib</code>, <code>reactable</code>) live in
 <code>Suggests</code>, so the client itself stays headless. If something
-is missing, the launcher names it. The Excel download also needs
-<code>writexl</code>; without it, the app tells you so when you ask for
-a workbook.</p>
+is missing, the launcher names it. The Excel download also requires
+<code>writexl</code>. If this package is missing, a message appears when
+a workbook is requested.</p>
 <div class="section level2">
 <h2 id="open-something">Open something<a class="anchor" aria-label="anchor" href="#open-something"></a>
 </h2>
-<p>You can try the app right now with no SeaTable account and no
-network:</p>
+<p>The application can be tested without a SeaTable account or a network
+connection:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">harbouR</span><span class="fu">::</span><span class="fu"><a href="../reference/hb_run_explorer.html">hb_run_explorer</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
 <p>Then choose <strong>Use the example base</strong> in the Source

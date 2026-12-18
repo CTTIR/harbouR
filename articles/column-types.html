@@ -109,14 +109,14 @@
 <p><img class="cttir-vignette-logo-light" src="figures/logo.svg" alt="harbouR logo" width="120" height="139"><img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="harbouR logo" width="120" height="139"></p>
 </div>
 <!-- cttir-vignette-logo: end -->
-<p>harbouR maps SeaTable’s column types onto predictable R types, so the
-tibble you get back is analysis-ready, not raw JSON. This vignette is
-the reference.</p>
+<p>In harbouR, each SeaTable column type is mapped to a defined R type.
+The result is a tibble suitable for analysis in place of the raw JSON.
+This vignette documents the mapping.</p>
 <div class="section level2">
 <h2 id="the-mapping-table">The mapping table<a class="anchor" aria-label="anchor" href="#the-mapping-table"></a>
 </h2>
-<p>The table below is derived from <code><a href="../reference/hb_column_types.html">hb_column_types()</a></code> so it
-cannot drift out of sync with the code:</p>
+<p>The table is derived directly from <code><a href="../reference/hb_column_types.html">hb_column_types()</a></code> to
+ensure agreement with the code:</p>
 <div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/CTTIR/harbouR" class="external-link">harbouR</a></span><span class="op">)</span></span>
 <span><span class="va">types</span> <span class="op">&lt;-</span> <span class="fu"><a href="../reference/hb_column_types.html">hb_column_types</a></span><span class="op">(</span><span class="op">)</span></span>
@@ -466,9 +466,9 @@ downloaded via <code><a href="../reference/hb_download_file.html">hb_download_fi
 <div class="section level3">
 <h3 id="read-only-columns">Read-only columns<a class="anchor" aria-label="anchor" href="#read-only-columns"></a>
 </h3>
-<p>harbouR leaves columns of these types out of every write, so you can
-round-trip a tibble through harbouR without writing back computed values
-by accident.</p>
+<p>Columns of these types are excluded from every write. A tibble can
+therefore be transferred to R and back with harbouR without
+inadvertently writing computed values.</p>
 <div class="sourceCode" id="cb8"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/subset.html" class="external-link">subset</a></span><span class="op">(</span><span class="fu"><a href="../reference/hb_column_types.html">hb_column_types</a></span><span class="op">(</span><span class="op">)</span>, <span class="va">read_only</span><span class="op">)</span><span class="op">$</span><span class="va">seatable</span></span>
 <span><span class="co">#&gt;  [1] "link"          "link-formula"  "formula"       "auto-number"  </span></span>

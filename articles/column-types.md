@@ -2,15 +2,15 @@
 
 ![harbouR logo](figures/logo.svg)![harbouR logo](figures/logo-dark.svg)
 
-harbouR maps SeaTable’s column types onto predictable R types, so the
-tibble you get back is analysis-ready, not raw JSON. This vignette is
-the reference.
+In harbouR, each SeaTable column type is mapped to a defined R type. The
+result is a tibble suitable for analysis in place of the raw JSON. This
+vignette documents the mapping.
 
 ## The mapping table
 
-The table below is derived from
+The table is derived directly from
 [`hb_column_types()`](https://cttir.github.io/harbouR/reference/hb_column_types.md)
-so it cannot drift out of sync with the code:
+to ensure agreement with the code:
 
 ``` r
 
@@ -184,9 +184,9 @@ Each entry is a list of file objects with `name`, `size`, `type` and
 
 ### Read-only columns
 
-harbouR leaves columns of these types out of every write, so you can
-round-trip a tibble through harbouR without writing back computed values
-by accident.
+Columns of these types are excluded from every write. A tibble can
+therefore be transferred to R and back with harbouR without
+inadvertently writing computed values.
 
 ``` r
 

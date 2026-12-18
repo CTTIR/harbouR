@@ -4,20 +4,22 @@
 
 [`hb_run_explorer()`](https://cttir.github.io/harbouR/reference/hb_run_explorer.md)
 launches a Shiny app for working with a SeaTable base without writing
-any R. Reach for it when you want to *see* what is in a base; reach for
-the programmatic API
+any R. Use the application to *inspect* the contents of a base and the
+programmatic API
 ([`hb_read_table()`](https://cttir.github.io/harbouR/reference/hb_read_table.md),
 [`hb_query()`](https://cttir.github.io/harbouR/reference/hb_query.md)
-and friends) when you want to *do* something with the data.
+and related functions) to *process* the data.
 
 The app and its UI dependencies (`shiny`, `bslib`, `reactable`) live in
 `Suggests`, so the client itself stays headless. If something is
-missing, the launcher names it. The Excel download also needs `writexl`;
-without it, the app tells you so when you ask for a workbook.
+missing, the launcher names it. The Excel download also requires
+`writexl`. If this package is missing, a message appears when a workbook
+is requested.
 
 ## Open something
 
-You can try the app right now with no SeaTable account and no network:
+The application can be tested without a SeaTable account or a network
+connection:
 
 ``` r
 

@@ -2,11 +2,12 @@
 
 ![harbouR logo](figures/logo.svg)![harbouR logo](figures/logo-dark.svg)
 
-You have a SeaTable base of patient samples and you want to pull it into
-R for analysis, push your results back, and attach the resulting PDF
-reports - all without leaving R. `harbouR` is an unofficial R client
-that lets you do exactly that, against a **self-hosted SeaTable server**
-or against an exported **`.dtable` file** with no server at all.
+In this example, patient sample data are imported from a SeaTable base
+into R for analysis. The results are then written back to the base and
+the corresponding PDF reports attached, all within R. `harbouR` is an
+unofficial R client supporting this workflow with a **self-hosted
+SeaTable server** or against an exported **`.dtable` file** with no
+server at all.
 
 > SeaTable is a trademark of SeaTable GmbH; harbouR is not affiliated
 > with or endorsed by SeaTable GmbH.
@@ -31,8 +32,8 @@ transparently when it expires - you never see it.
 
 ## Inspect the base
 
-The remaining chunks here all run **offline**, against the bundled
-example data, so you can knit the vignette without a server.
+The remaining chunks run **offline** using the supplied example data.
+The vignette can therefore be knitted without a server.
 
 ``` r
 
@@ -151,8 +152,8 @@ citation("harbouR")
 #>   }
 ```
 
-The text and the BibTeX entry are both generated from the package
-metadata, so they always match the version you have installed.
+Both the text and the BibTeX entry are generated from the package
+metadata and thus refer to the installed version.
 
 ## Authors
 
