@@ -184,8 +184,8 @@ list-columns for multi-select / collaborator / file values:</p>
 <div class="section level2">
 <h2 id="analyse">Analyse<a class="anchor" aria-label="anchor" href="#analyse"></a>
 </h2>
-<p><code>samples</code> is a regular tibble. Everything you already know
-about dplyr / ggplot2 / etc. just works:</p>
+<p>As <code>samples</code> is a standard tibble, the usual operations in
+dplyr, ggplot2 and related packages apply:</p>
 <div class="sourceCode" id="cb5"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="va">samples</span><span class="op">[</span><span class="va">samples</span><span class="op">$</span><span class="va">Status</span> <span class="op">==</span> <span class="st">"ready"</span>, <span class="fu"><a href="https://rdrr.io/r/base/c.html" class="external-link">c</a></span><span class="op">(</span><span class="st">"Name"</span>, <span class="st">"Concentration"</span>, <span class="st">"Collected"</span><span class="op">)</span><span class="op">]</span></span>
 <span><span class="co">#&gt; <span style="color: #949494;"># A tibble: 1 × 3</span></span></span>

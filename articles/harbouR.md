@@ -84,8 +84,8 @@ samples
 
 ## Analyse
 
-`samples` is a regular tibble. Everything you already know about dplyr /
-ggplot2 / etc. just works:
+As `samples` is a standard tibble, the usual operations in dplyr,
+ggplot2 and related packages apply:
 
 ``` r
 

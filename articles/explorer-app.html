@@ -143,17 +143,17 @@ password input is written into the page’s HTML.</li>
 <li>
 <strong>The example base</strong>, above.</li>
 </ul>
-<p>Shiny refuses uploads larger than 5 MB unless told otherwise, and an
-export with attachments is often bigger than that, so while the explorer
-runs it accepts files up to 1 GB. To choose another limit, set the
-<code>shiny.maxRequestSize</code> option, in bytes, before you start the
-app; a value you set yourself is left as it is:</p>
+<p>By default, Shiny rejects uploads exceeding 5 MB. As an export
+containing attachments often exceeds this limit, the explorer accepts
+files of up to 1 GB while running. To specify a different limit, set the
+<code>shiny.maxRequestSize</code> option in bytes before starting the
+application. An explicitly specified value is retained:</p>
 <div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="https://rdrr.io/r/base/options.html" class="external-link">options</a></span><span class="op">(</span>shiny.maxRequestSize <span class="op">=</span> <span class="fl">2</span> <span class="op">*</span> <span class="fl">1024</span><span class="op">^</span><span class="fl">3</span><span class="op">)</span> <span class="co"># 2 GB</span></span>
 <span><span class="fu">harbouR</span><span class="fu">::</span><span class="fu"><a href="../reference/hb_run_explorer.html">hb_run_explorer</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
-<p>You can also hand the app something you already have. Extract a
-file’s assets when you open it, as the Source panel does, or a
-<code>.dtable</code> download leaves its attachments behind:</p>
+<p>An existing file can also be supplied to the application. Extract its
+assets when opening the file, as in the Source panel. Otherwise, the
+attachments in a <code>.dtable</code> download are omitted:</p>
 <div class="sourceCode" id="cb3"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu">harbouR</span><span class="fu">::</span><span class="fu"><a href="../reference/hb_run_explorer.html">hb_run_explorer</a></span><span class="op">(</span></span>
 <span>  <span class="fu">harbouR</span><span class="fu">::</span><span class="fu"><a href="../reference/hb_read_dtable.html">hb_read_dtable</a></span><span class="op">(</span><span class="st">"my-base.dtable"</span>, assets <span class="op">=</span> <span class="st">"extract"</span><span class="op">)</span></span>
@@ -163,11 +163,12 @@ file’s assets when you open it, as the Source panel does, or a
 <div class="section level2">
 <h2 id="the-panels">The panels<a class="anchor" aria-label="anchor" href="#the-panels"></a>
 </h2>
-<p>The left rail lists every table in the base. Under each name is a
-band of coloured segments - one per column, coloured by what kind of
-thing the column holds. It is there so you can see the <em>shape</em> of
-a sixty-column table before you open it: a table that is mostly
-measurements looks different from one that is mostly text.</p>
+<p>The left panel lists all tables in the base. Below each name, a
+coloured segment represents each column and identifies the type of data
+it contains. The <em>shape</em> of a table with sixty columns is thus
+apparent before the table is opened. A table containing predominantly
+measurements can be distinguished from one containing predominantly
+text.</p>
 <ul>
 <li>
 <strong>Data.</strong> The table as a tibble, searchable and
@@ -201,12 +202,12 @@ cannot hold, which the app tells you about.</li>
 <div class="section level2">
 <h2 id="colour">Colour<a class="anchor" aria-label="anchor" href="#colour"></a>
 </h2>
-<p>The explorer retains its viridis palette independently of the package
-badge. The palette is colourblind-safe and perceptually uniform. Column
-types are grouped into families - text, quantity, time, choice,
-attachment, relationship, and the ones SeaTable maintains itself - and
-each family keeps its colour everywhere in the app, so the rail and the
-schema table read as one system.</p>
+<p>The explorer retains its colourblind-safe, perceptually uniform
+viridis palette independently of the package badge. Column types are
+grouped into families comprising text, quantity, time, choice,
+attachment, relationship and fields maintained by SeaTable. Each family
+is assigned the same colour throughout the application, including the
+left panel and the schema table.</p>
 </div>
 <div class="section level2">
 <h2 id="next-steps">Next steps<a class="anchor" aria-label="anchor" href="#next-steps"></a>

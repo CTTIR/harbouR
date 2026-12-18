@@ -39,11 +39,11 @@ The Source panel takes three kinds of input:
   input is written into the page’s HTML.
 - **The example base**, above.
 
-Shiny refuses uploads larger than 5 MB unless told otherwise, and an
-export with attachments is often bigger than that, so while the explorer
-runs it accepts files up to 1 GB. To choose another limit, set the
-`shiny.maxRequestSize` option, in bytes, before you start the app; a
-value you set yourself is left as it is:
+By default, Shiny rejects uploads exceeding 5 MB. As an export
+containing attachments often exceeds this limit, the explorer accepts
+files of up to 1 GB while running. To specify a different limit, set the
+`shiny.maxRequestSize` option in bytes before starting the application.
+An explicitly specified value is retained:
 
 ``` r
 
@@ -51,9 +51,9 @@ options(shiny.maxRequestSize = 2 * 1024^3) # 2 GB
 harbouR::hb_run_explorer()
 ```
 
-You can also hand the app something you already have. Extract a file’s
-assets when you open it, as the Source panel does, or a `.dtable`
-download leaves its attachments behind:
+An existing file can also be supplied to the application. Extract its
+assets when opening the file, as in the Source panel. Otherwise, the
+attachments in a `.dtable` download are omitted:
 
 ``` r
 
@@ -65,11 +65,12 @@ harbouR::hb_run_explorer(harbouR::hb_client())
 
 ## The panels
 
-The left rail lists every table in the base. Under each name is a band
-of coloured segments - one per column, coloured by what kind of thing
-the column holds. It is there so you can see the *shape* of a
-sixty-column table before you open it: a table that is mostly
-measurements looks different from one that is mostly text.
+The left panel lists all tables in the base. Below each name, a coloured
+segment represents each column and identifies the type of data it
+contains. The *shape* of a table with sixty columns is thus apparent
+before the table is opened. A table containing predominantly
+measurements can be distinguished from one containing predominantly
+text.
 
 - **Data.** The table as a tibble, searchable and filterable.
   List-valued cells - attachments, multi-selects - are joined for
@@ -94,12 +95,12 @@ measurements looks different from one that is mostly text.
 
 ## Colour
 
-The explorer retains its viridis palette independently of the package
-badge. The palette is colourblind-safe and perceptually uniform. Column
-types are grouped into families - text, quantity, time, choice,
-attachment, relationship, and the ones SeaTable maintains itself - and
-each family keeps its colour everywhere in the app, so the rail and the
-schema table read as one system.
+The explorer retains its colourblind-safe, perceptually uniform viridis
+palette independently of the package badge. Column types are grouped
+into families comprising text, quantity, time, choice, attachment,
+relationship and fields maintained by SeaTable. Each family is assigned
+the same colour throughout the application, including the left panel and
+the schema table.
 
 ## Next steps
 
