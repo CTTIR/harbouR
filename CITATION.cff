@@ -35,4 +35,4 @@ license: MIT
 identifiers:
 - type: doi
   value: 10.5281/zenodo.21889936
-  description: Zenodo DOI (reserved; resolves once the record is published)
+  description: Zenodo archive of harbouR 1.0.0

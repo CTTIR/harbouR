@@ -16,7 +16,7 @@ MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.or
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-Zenodo DOI reserved for the release: `10.5281/zenodo.21889936` (not yet published).
+Zenodo DOI for harbouR 1.0.0 — [10.5281/zenodo.21889936](https://doi.org/10.5281/zenodo.21889936).
 <!-- The CRAN status and download badges belong here once harbouR is
      accepted. Until then their link target, CRAN.R-project.org/package=harbouR,
      is a 404, and a submission carrying a broken URL gets bounced:
