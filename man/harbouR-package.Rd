@@ -105,7 +105,7 @@ Authors:
 \itemize{
   \item R. Heller \email{raban.heller@uni-ulm.de} (\href{https://orcid.org/0000-0001-8006-9742}{ORCID}) (affiliation: Ulm University) [copyright holder]
   \item Elisabeth Manger
-  \item Wiebke Derz
+  \item Wiebke Derz (\href{https://orcid.org/0000-0003-3841-3065}{ORCID})
   \item Maximilian Kelsch
   \item Matthias Ring
   \item Vinzent Forstmeier
