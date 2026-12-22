@@ -1,6 +1,12 @@
 # Get started with harbouR
 
+Package maintainer R. Heller ([ORCID
+0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))
+
 ![harbouR logo](figures/logo.svg)![harbouR logo](figures/logo-dark.svg)
+
+The Zenodo DOI `10.5281/zenodo.21889936` is reserved for `harbouR` and
+will resolve after publication.
 
 In this example, patient sample data are imported from a SeaTable base
 into R for analysis. The results are then written back to the base and

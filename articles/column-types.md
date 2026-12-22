@@ -1,6 +1,12 @@
 # Column types and coercion
 
+Package maintainer R. Heller ([ORCID
+0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))
+
 ![harbouR logo](figures/logo.svg)![harbouR logo](figures/logo-dark.svg)
+
+The Zenodo DOI `10.5281/zenodo.21889936` is reserved for `harbouR` and
+will resolve after publication.
 
 In harbouR, each SeaTable column type is mapped to a defined R type. The
 result is a tibble suitable for analysis in place of the raw JSON. This
