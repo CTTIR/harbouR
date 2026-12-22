@@ -97,4 +97,20 @@ Authors:
   ([ORCID](https://orcid.org/0000-0001-8006-9742)) (affiliation: Ulm
   University) \[copyright holder\]
 
+- Elisabeth Manger
+
+- Wiebke Derz
+
+- Maximilian Kelsch
+
+- Matthias Ring
+
+- Vinzent Forstmeier
+
+- Gerhard Achatz ([ORCID](https://orcid.org/0000-0001-5064-5913))
+
+- Konrad Steinestel
+
 - Simon Giebel
+
+- Paul Elsinghorst ([ORCID](https://orcid.org/0000-0001-8999-3122))
