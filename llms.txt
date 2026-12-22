@@ -1,7 +1,7 @@
 # harbouR ![harbouR logo](reference/figures/logo-with-name.png)
 
-Zenodo DOI reserved for the release: `10.5281/zenodo.21889936` (not yet
-published).
+Zenodo DOI for harbouR 1.0.0 —
+[`10.5281/zenodo.21889936`](https://doi.org/10.5281/zenodo.21889936).
 
 **harbouR** is an unofficial R client for working with
 [SeaTable](https://seatable.com/) data from R — either from a **local

@@ -5,8 +5,8 @@ Package maintainer R. Heller ([ORCID
 
 ![harbouR logo](figures/logo.svg)![harbouR logo](figures/logo-dark.svg)
 
-The Zenodo DOI `10.5281/zenodo.21889936` is reserved for `harbouR` and
-will resolve after publication.
+Zenodo DOI for harbouR 1.0.0 —
+[`10.5281/zenodo.21889936`](https://doi.org/10.5281/zenodo.21889936).
 
 In harbouR, each SeaTable column type is mapped to a defined R type. The
 result is a tibble suitable for analysis in place of the raw JSON. This

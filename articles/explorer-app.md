@@ -5,8 +5,8 @@ Package maintainer R. Heller ([ORCID
 
 ![harbouR logo](figures/logo.svg)![harbouR logo](figures/logo-dark.svg)
 
-The Zenodo DOI `10.5281/zenodo.21889936` is reserved for `harbouR` and
-will resolve after publication.
+Zenodo DOI for harbouR 1.0.0 —
+[`10.5281/zenodo.21889936`](https://doi.org/10.5281/zenodo.21889936).
 
 [`hb_run_explorer()`](https://cttir.github.io/harbouR/reference/hb_run_explorer.md)
 launches a Shiny app for working with a SeaTable base without writing
