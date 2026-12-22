@@ -10,8 +10,26 @@ authors:
   given-names: R.
   orcid: https://orcid.org/0000-0001-8006-9742
   affiliation: "Ulm University"
+- family-names: Manger
+  given-names: Elisabeth
+- family-names: Derz
+  given-names: Wiebke
+- family-names: Kelsch
+  given-names: Maximilian
+- family-names: Ring
+  given-names: Matthias
+- family-names: Forstmeier
+  given-names: Vinzent
+- family-names: Achatz
+  given-names: Gerhard
+  orcid: https://orcid.org/0000-0001-5064-5913
+- family-names: Steinestel
+  given-names: Konrad
 - family-names: Giebel
   given-names: Simon
+- family-names: Elsinghorst
+  given-names: Paul
+  orcid: https://orcid.org/0000-0001-8999-3122
 repository-code: https://github.com/CTTIR/harbouR
 license: MIT
 identifiers:

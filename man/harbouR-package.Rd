@@ -104,7 +104,15 @@ Useful links:
 Authors:
 \itemize{
   \item R. Heller \email{raban.heller@uni-ulm.de} (\href{https://orcid.org/0000-0001-8006-9742}{ORCID}) (affiliation: Ulm University) [copyright holder]
+  \item Elisabeth Manger
+  \item Wiebke Derz
+  \item Maximilian Kelsch
+  \item Matthias Ring
+  \item Vinzent Forstmeier
+  \item Gerhard Achatz (\href{https://orcid.org/0000-0001-5064-5913}{ORCID})
+  \item Konrad Steinestel
   \item Simon Giebel
+  \item Paul Elsinghorst (\href{https://orcid.org/0000-0001-8999-3122}{ORCID})
 }
 
 }

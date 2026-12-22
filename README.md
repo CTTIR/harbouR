@@ -160,14 +160,16 @@ you have installed:
 citation("harbouR")
 #> To cite harbouR in publications, please use:
 #> 
-#>   Heller R, Giebel S (2026). _harbouR: R Client for SeaTable Collaborative Databases_. R
-#>   package version 1.0.0, <https://github.com/CTTIR/harbouR>.
+#>   Heller R, Manger E, Derz W, Kelsch M, Ring M, Forstmeier V, Achatz G,
+#>   Steinestel K, Giebel S, Elsinghorst P (2026). _harbouR: R Client for
+#>   SeaTable Collaborative Databases_. R package version 1.0.0,
+#>   <https://github.com/CTTIR/harbouR>.
 #> 
 #> A BibTeX entry for LaTeX users is
 #> 
 #>   @Manual{,
 #>     title = {{harbouR}: R Client for {SeaTable} Collaborative Databases},
-#>     author = {R. Heller and Simon Giebel},
+#>     author = {R. Heller and Elisabeth Manger and Wiebke Derz and Maximilian Kelsch and Matthias Ring and Vinzent Forstmeier and Gerhard Achatz and Konrad Steinestel and Simon Giebel and Paul Elsinghorst},
 #>     year = {2026},
 #>     note = {R package version 1.0.0},
 #>     url = {https://github.com/CTTIR/harbouR},
@@ -176,8 +178,7 @@ citation("harbouR")
 
 ## Authors
 
-harbouR is by Raban Heller and Simon Giebel. It grew out of their needs,
-field testing and data.
+harbouR is by Raban Heller, Elisabeth Manger, Wiebke Derz, Maximilian Kelsch, Matthias Ring, Vinzent Forstmeier, Gerhard Achatz, Konrad Steinestel, Simon Giebel and Paul Elsinghorst. It grew out of their needs, field testing and data.
 
 ## What harbouR is for
 
