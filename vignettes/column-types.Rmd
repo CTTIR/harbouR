@@ -10,6 +10,8 @@ resource_files:
   - figures/logo-dark.svg
 ---
 
+Package maintainer R. Heller ([ORCID 0000-0001-8006-9742](https://orcid.org/0000-0001-8006-9742))
+
 <!-- cttir-vignette-logo: start -->
 <style>
 .cttir-vignette-logo { float: right; width: 120px; max-width: 30%; margin: 0 0 1rem 1.5rem; }
@@ -30,6 +32,8 @@ resource_files:
   <img class="cttir-vignette-logo-dark" src="figures/logo-dark.svg" alt="harbouR logo" width="120" height="139" />
 </div>
 <!-- cttir-vignette-logo: end -->
+
+The Zenodo DOI `10.5281/zenodo.21889936` is reserved for `harbouR` and will resolve after publication.
 
 
 ```{r setup, include = FALSE}
