@@ -16,7 +16,7 @@ MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](https://opensource.or
 experimental](https://img.shields.io/badge/lifecycle-experimental-orange.svg)](https://lifecycle.r-lib.org/articles/stages.html#experimental)
 <!-- badges: end -->
 
-Zenodo DOI for harbouR 1.0.0 — [`10.5281/zenodo.21889936`](https://doi.org/10.5281/zenodo.21889936).
+[harbouR 1.0.0 on Zenodo](https://doi.org/10.5281/zenodo.21889936) · 22 December 2026
 <!-- The CRAN status and download badges belong here once harbouR is
      accepted. Until then their link target, CRAN.R-project.org/package=harbouR,
      is a 404, and a submission carrying a broken URL gets bounced:
@@ -151,6 +151,8 @@ that it works. Track progress or request one at
 <https://github.com/CTTIR/harbouR/issues>.
 
 ## Citation
+
+For the archived source of harbouR 1.0.0, cite [10.5281/zenodo.21889936](https://doi.org/10.5281/zenodo.21889936).
 
 If harbouR contributes to work you publish, please cite it. The entry is
 generated from the package metadata, so it always matches the version
