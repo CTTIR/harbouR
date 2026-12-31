@@ -152,7 +152,7 @@ that it works. Track progress or request one at
 
 ## Citation
 
-For the archived source of harbouR 1.0.0, cite [10.5281/zenodo.21889936](https://doi.org/10.5281/zenodo.21889936).
+For the archived source of harbouR 1.0.0, cite [`10.5281/zenodo.21889936`](https://doi.org/10.5281/zenodo.21889936).
 
 If harbouR contributes to work you publish, please cite it. The entry is
 generated from the package metadata, so it always matches the version
