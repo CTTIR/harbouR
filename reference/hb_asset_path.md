@@ -53,5 +53,5 @@ Other dtable:
 path <- system.file("extdata", "example.dtable", package = "harbouR")
 base <- hb_read_dtable(path, assets = "extract")
 hb_asset_path(base, "file://dtable-bundle/asset/files/2026-07/readme.txt")
-#> [1] "/tmp/RtmpUoj1jy/harbour-assets-19023d881255/asset/files/2026-07/readme.txt"
+#> [1] "/tmp/Rtmp7OKAIg/harbour-assets-18451c8413ad/asset/files/2026-07/readme.txt"
 ```
